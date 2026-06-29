@@ -1,0 +1,6 @@
+{
+  "name": "Shorts Automation Studio",
+  "description": "أداة ذكية لأتمتة صناعة وجدولة فيديوهات الأطفال القصيرة (Reels & TikTok) باستخدام بايثون وذكاء اصطناعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
